@@ -46,7 +46,7 @@
   </script>
 </head>
 <body>
-  <a class="skip" href="#about">Skip to content</a>
+  <a class="skip" href="#projects">Skip to content</a>
   <div class="progress" aria-hidden="true"><span id="progress"></span></div>
   <div class="bg-fx" aria-hidden="true"><i></i><i></i></div>
 
@@ -57,10 +57,10 @@
         <span class="brand__name">Caleb</span><b>/&gt;</b>
       </a>
       <nav class="nav__links" id="navLinks" aria-label="Main">
-        <a href="#about">About</a>
-        <a href="#experience">Experience</a>
         <a href="#projects">Projects</a>
         <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#about">About</a>
         <a href="#resume">Résumé</a>
         <a href="#contact">Contact</a>
       </nav>
@@ -82,11 +82,11 @@
           <div class="hero__copy">
             <span class="status rise"><span class="pulse"></span> Open to full-time roles · Nigeria</span>
             <h1 class="rise" style="--d:.08s">
-              <span class="hi">// Hi, I'm Caleb.</span>
+              <span class="hero__intro"><img class="hero__avatar" src="assets/img/me.jpg" alt="Portrait of Olusegun Caleb" width="56" height="56" /><span class="hi">// Hi, I'm Caleb.</span></span>
               I build useful web applications, <span class="grad">from database to interface.</span>
             </h1>
             <p class="hero__lead rise" style="--d:.16s">
-              I'm a Computer Science graduate and <strong>PHP-focused full-stack developer</strong>. I build secure, database-driven web applications with PHP, MySQL, JavaScript and Bootstrap — from the schema and authentication to the responsive interface on top. I'm looking for my first full-time role.
+              Computer Science graduate building secure web apps with PHP, Laravel and MySQL, from database to interface.
             </p>
             <div class="hero__actions rise" style="--d:.24s">
               <a href="#projects" class="btn btn--primary btn--lg">View my projects <i class="fa-solid fa-arrow-down"></i></a>
@@ -101,17 +101,11 @@
 
           <div class="hero__visual rise" style="--d:.2s">
             <div class="portrait"><img src="assets/img/me.jpg" alt="Portrait of Caleb, full-stack developer" width="1000" height="1000" fetchpriority="high" /></div>
-            <div class="float float--badge">
-              <i class="fa-solid fa-briefcase"></i>
-              <div><b>Open to work</b><small>First full-time role</small></div>
-            </div>
             <div class="float float--code" aria-hidden="true">
               <div class="dots"><i></i><i></i><i></i></div>
               <span class="k">const</span> caleb <span class="p">=</span> <span class="p">{</span><br>
               &nbsp;&nbsp;role<span class="p">:</span> <span class="s">"Full-Stack Dev"</span><span class="p">,</span><br>
-              &nbsp;&nbsp;focus<span class="p">:</span> <span class="p">[</span><span class="s">"PHP"</span><span class="p">,</span> <span class="s">"MySQL"</span><span class="p">],</span><br>
-              &nbsp;&nbsp;degree<span class="p">:</span> <span class="s">"B.Sc. Computer Sci"</span><span class="p">,</span><br>
-              &nbsp;&nbsp;openToWork<span class="p">:</span> <span class="b">true</span><br>
+              &nbsp;&nbsp;focus<span class="p">:</span> <span class="p">[</span><span class="s">"PHP"</span><span class="p">,</span> <span class="s">"Laravel"</span><span class="p">,</span> <span class="s">"MySQL"</span><span class="p">]</span><br>
               <span class="p">};</span>
             </div>
           </div>
@@ -120,157 +114,52 @@
         <div class="facts">
           <div class="fact reveal"><i class="fa-solid fa-graduation-cap"></i><div><b>B.Sc. Computer Science</b><span>Redeemer's University, 2020 – 2024</span></div></div>
           <div class="fact reveal" style="--d:.07s"><i class="fa-solid fa-award"></i><div><b>Software Development Certificate</b><span>Moat Academy, 2026</span></div></div>
-          <div class="fact reveal" style="--d:.14s"><i class="fa-solid fa-laptop-code"></i><div><b>6 featured projects</b><span>Live demos and case studies</span></div></div>
+          <div class="fact reveal" style="--d:.14s"><i class="fa-solid fa-laptop-code"></i><div><b>4 featured projects</b><span>Plus 2 earlier builds &amp; case studies</span></div></div>
           <div class="fact reveal" style="--d:.21s"><i class="fa-solid fa-pen-ruler"></i><div><b>UI/UX background</b><span>Figma prototypes and dev handoff</span></div></div>
         </div>
       </div>
     </section>
 
-    <!-- ABOUT -->
-    <section id="about" class="block">
-      <div class="container">
-        <div class="about">
-          <div class="about__text reveal">
-            <div class="eyebrow">01 — About me</div>
-            <h2 class="sec-title" style="margin-bottom:1.6rem">A developer who cares how it works <span class="grad">and how it feels.</span></h2>
-            <p>Hi, I'm Caleb, a full-stack web developer passionate about building modern, responsive, and scalable web applications that deliver real value to users.</p>
-            <p>I hold a <strong>B.Sc. in Computer Science from Redeemer's University</strong>, and I recently completed an intensive 3-month Full Stack software development bootcamp at <strong>Moat Academy</strong>, where I sharpened my skills building full-stack web applications from the ground up.</p>
-            <p>I'm comfortable working across the stack with PHP, Laravel, MySQL, and JavaScript, and I enjoy turning an idea into a working, well-structured application — from designing the database to building a clean, responsive interface on top of it. My earlier work as a UI/UX and graphics designer also means I understand what design teams hand over, and what good handoff looks like.</p>
-            <div class="callout">
-              <span class="pulse"></span>
-              <div><b>Looking for my first full-time role</b><span>I want a team where I can keep learning, contribute real value early, and grow alongside experienced engineers.</span></div>
-            </div>
-          </div>
-
-          <div class="bring">
-            <div class="card reveal" style="--d:.05s"><div class="ico"><i class="fa-solid fa-database"></i></div><div><h3>Database-first thinking</h3><p>Relational schemas and PDO prepared statements keep data organised and injection risk low.</p></div></div>
-            <div class="card reveal" style="--d:.12s"><div class="ico"><i class="fa-solid fa-user-shield"></i></div><div><h3>Secure by default</h3><p>Session-based role access, password hashing and OTP-verified accounts in the apps I build.</p></div></div>
-            <div class="card reveal" style="--d:.19s"><div class="ico"><i class="fa-solid fa-pen-ruler"></i></div><div><h3>Design-aware engineer</h3><p>Figma prototypes and requirements work mean I read designs well and ship interfaces that match.</p></div></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- EXPERIENCE -->
-    <section id="experience" class="block" style="padding-top:0">
-      <div class="container">
-        <div class="sec-head reveal">
-          <div class="eyebrow">02 — Professional experience</div>
-          <h2 class="sec-title">Professional experience <span class="grad">&amp; education.</span></h2>
-          <p class="sec-sub">Client projects, product and design roles, software development training, and academic experience.</p>
-        </div>
-
-        <div class="timeline">
-          <article class="tl reveal">
-            <div class="tl__date"><b>Aug – Present</b>2026</div>
-            <div class="card">
-              <div class="tl__top"><span class="chip">Freelance</span></div>
-              <h3>Freelance Web Developer</h3>
-              <div class="tl__org"><a href="https://kabneticportfolio.vercel.app/" target="_blank" rel="noopener">View freelance portfolio <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
-              <ul>
-                <li>Secured projects with multiple international clients, tailoring each website to their goals and requirements.</li>
-                <li>Delivered client websites within 24 hours, meeting each client's expectations and project requirements.</li>
-                <li>Integrated chatbot features to answer visitor questions and guide prospective customers to relevant services.</li>
-              </ul>
-            </div>
-          </article>
-
-          <article class="tl reveal">
-            <div class="tl__date"><b>Apr – Jul</b>2026</div>
-            <div class="card">
-              <div class="tl__top"><span class="chip">Training</span></div>
-              <h3>Software Development Bootcamp Trainee</h3>
-              <div class="tl__org">Moat Academy</div>
-              <ul>
-                <li>Completed an intensive full-stack curriculum covering HTML, CSS, JavaScript, PHP, MySQL, Bootstrap and Git, delivering 2 hands-on projects to sprint deadlines.</li>
-                <li>Applied modern development workflows and industry best practices to meet all sprint deadlines.</li>
-                <li>Earned a Software Development Certificate by completing every required project milestone and assessment.</li>
-              </ul>
-            </div>
-          </article>
-
-          <article class="tl reveal">
-            <div class="tl__date"><b>Feb – Jul</b>2026</div>
-            <div class="card">
-              <div class="tl__top"><span class="chip chip--blue">Design</span></div>
-              <h3>UI Designer <span style="font-weight:400;color:var(--muted);font-size:.8em">(alongside the bootcamp)</span></h3>
-              <div class="tl__org">HOPn <span>— Germany (Remote)</span></div>
-              <ul>
-                <li>Mapped the applicant journey for a SaaS recruitment platform's HR-AI CV workflow — from upload through AI-assisted screening to shortlisting — into a fully navigable Figma prototype, working directly with data and logic requirements.</li>
-                <li>Built responsive screens and interaction states for a finance app's onboarding-to-conversion flow, coordinating with stakeholders on requirements.</li>
-                <li>Balanced this design work alongside a concurrent full-stack development bootcamp, meeting both design assignments and programme milestones on schedule.</li>
-              </ul>
-            </div>
-          </article>
-
-          <article class="tl reveal">
-            <div class="tl__date"><b>Jan – Dec</b>2025</div>
-            <div class="card">
-              <div class="tl__top"><span class="chip chip--blue">Design</span><span class="chip">NYSC</span></div>
-              <h3>UI &amp; Graphics Designer</h3>
-              <div class="tl__org">Powersoft Integrated Solutions Ltd <span>— Ikeja, Lagos</span></div>
-              <ul>
-                <li>Designed and prototyped a multi-payment approval workflow end-to-end, from static screens through animated, interactive Figma prototypes, ahead of development handoff.</li>
-                <li>Delivered consistent, on-schedule output across multiple simultaneous design workstreams while communicating regularly with project managers and stakeholders.</li>
-                <li>Prepared on-brand graphic design assets for a company webinar.</li>
-              </ul>
-            </div>
-          </article>
-
-          <article class="tl reveal">
-            <div class="tl__date"><b>2020 – 2024</b>Feb – Oct</div>
-            <div class="card">
-              <div class="tl__top"><span class="chip">Education</span></div>
-              <h3>B.Sc. Computer Science</h3>
-              <div class="tl__org">Redeemer's University</div>
-              <ul>
-                <li>Also holds the NYSC Certificate of National Service (2025) and the Moat Academy Software Development Certificate (2026).</li>
-              </ul>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
     <!-- PROJECTS -->
-    <section id="projects" class="block" style="padding-top:0">
+    <section id="projects" class="block">
       <div class="container">
         <div class="sec-head reveal">
-          <div class="eyebrow">03 — Projects</div>
+          <div class="eyebrow">01 — Projects</div>
           <h2 class="sec-title">Things I've <span class="grad">built.</span></h2>
           <p class="sec-sub">Selected web applications and client projects, with live demos and concise case studies.</p>
         </div>
 
         <div class="projects">
-          <!-- Dirty D's Mobile RV Detailing -->
+          <!-- Caleb's Corner -->
           <article class="card pcard reveal">
-            <button class="pcard__media" data-case="case-dirtyds" aria-label="Open Dirty D's Mobile RV Detailing case study">
-              <div class="frame"><div class="frame__bar"><i></i><i></i><i></i><span>dirtydsmobilervdetailing.com</span></div><div class="frame__view"><img src="assets/img/p5.png" alt="Dirty D's Mobile RV Detailing project preview" loading="lazy" /></div></div>
+            <button class="pcard__media" data-case="case-calebscorner" aria-label="Open Caleb's Corner case study">
+              <div class="frame"><div class="frame__bar"><i></i><i></i><i></i><span>calebs-corner.onrender.com</span></div><div class="frame__view"><img src="assets/img/p7.webp" alt="Caleb's Corner home page" loading="lazy" /></div></div>
             </button>
             <div class="pcard__body">
-              <div class="pcard__meta"><span class="chip chip--blue">Client website</span></div>
-              <h3>Dirty D's Mobile RV Detailing</h3>
-              <p class="pcard__desc">A client website for a mobile RV detailing business, presenting its services and service area with a clear path for customers to request an estimate or book a detail.</p>
+              <div class="pcard__meta"><span class="chip chip--blue">Personal AI workspace</span></div>
+              <h3>Caleb's Corner</h3>
+              <p class="pcard__desc">A Laravel personal website paired with a private, single-user AI workspace for managing leads, job search, Gmail outreach and follow-ups.</p>
               <ul class="points">
-                <li>Showcases exterior and interior detailing, wash packages, and additional RV care services.</li>
-                <li>Explains the business's service area and helps visitors estimate pricing based on their RV.</li>
-                <li>Uses responsive layouts, service imagery, and direct booking and contact actions.</li>
+                <li>Public personality-driven site plus an owner-only workspace with single-user auth and Gmail OAuth.</li>
+                <li>AI-assisted email drafting, voice transcription, OpenStreetMap lead discovery and PDF exports.</li>
+                <li>Docker on Render with a cron endpoint for reply and follow-up checks.</li>
               </ul>
-              <ul class="tags"><li>HTML / CSS</li><li>JavaScript</li><li>Responsive design</li><li>Client website</li></ul>
+              <ul class="tags"><li>Laravel</li><li>PHP</li><li>Bootstrap</li><li>Gmail API</li><li>AI APIs</li><li>OpenStreetMap</li><li>Docker</li></ul>
               <div class="pcard__actions">
-                <button class="btn btn--primary btn--sm" data-case="case-dirtyds">Case study <i class="fa-solid fa-arrow-right"></i></button>
-                <a class="icon-btn" style="width:40px;height:40px;border-radius:12px;font-size:.95rem" href="https://www.dirtydsmobilervdetailing.com/" target="_blank" rel="noopener" aria-label="Dirty D's Mobile RV Detailing live website"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                <button class="btn btn--primary btn--sm" data-case="case-calebscorner">Case study <i class="fa-solid fa-arrow-right"></i></button>
+                <a class="icon-btn" style="width:40px;height:40px;border-radius:12px;font-size:.95rem" href="https://calebs-corner.onrender.com/" target="_blank" rel="noopener" aria-label="Caleb's Corner live demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                <a class="icon-btn" style="width:40px;height:40px;border-radius:12px;font-size:.95rem" href="https://github.com/Calebstack/calebs-corner" target="_blank" rel="noopener" aria-label="Caleb's Corner source on GitHub"><i class="fa-brands fa-github"></i></a>
               </div>
             </div>
           </article>
 
           <!-- Employra -->
-          <article class="card pcard reveal">
+          <article class="card pcard reveal" style="--d:.08s">
             <button class="pcard__media" data-case="case-employra" aria-label="Open Employra case study">
               <div class="frame"><div class="frame__bar"><i></i><i></i><i></i><span>employra-production.up.railway.app</span></div><div class="frame__view"><img src="assets/img/p6.png" alt="Employra job platform home page" loading="lazy" /></div></div>
             </button>
             <div class="pcard__body">
-              <div class="pcard__meta"><span class="chip chip--blue">Hiring platform</span></div>
+              <div class="pcard__meta"><span class="chip chip--blue">Hiring platform</span><span class="chip">In development</span></div>
               <h3>Employra</h3>
               <p class="pcard__desc">A Laravel-powered hiring platform for job discovery, applications, and candidate-employer workflows, with private CV storage and application tracking.</p>
               <ul class="points">
@@ -310,74 +199,69 @@
             </div>
           </article>
 
-          <!-- CampusFind -->
-          <article class="card pcard reveal">
-            <button class="pcard__media" data-case="case-campusfind" aria-label="Open CampusFind case study">
-              <div class="frame"><div class="frame__bar"><i></i><i></i><i></i><span>campusfind.xo.je/campus</span></div><div class="frame__view"><img src="assets/img/p1.webp" alt="CampusFind lost and found web app home page" loading="lazy" /></div></div>
-            </button>
-            <div class="pcard__body">
-              <div class="pcard__meta"><span class="chip chip--blue">Lost &amp; found</span></div>
-              <h3>CampusFind</h3>
-              <p class="pcard__desc">A responsive lost-and-found platform for 50+ students and administrators to report, search for and reclaim items on campus.</p>
-              <ul class="points">
-                <li>Used PHP PDO prepared statements across 6 relational tables instead of raw SQL queries.</li>
-                <li>Added session-based role authentication and password hashing for secure access.</li>
-                <li>Built an AJAX/jQuery email check at signup and responsive Bootstrap CRUD and search features.</li>
-              </ul>
-              <ul class="tags"><li>PHP</li><li>PDO / MySQL</li><li>AJAX</li><li>jQuery</li><li>Bootstrap</li></ul>
-              <div class="pcard__actions">
-                <button class="btn btn--primary btn--sm" data-case="case-campusfind">Case study <i class="fa-solid fa-arrow-right"></i></button>
-                <a class="icon-btn" style="width:40px;height:40px;border-radius:12px;font-size:.95rem" href="https://campusfind.xo.je/campus/" target="_blank" rel="noopener" aria-label="CampusFind live demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                <a class="icon-btn" style="width:40px;height:40px;border-radius:12px;font-size:.95rem" href="https://github.com/Calebstack/CampusFind" target="_blank" rel="noopener" aria-label="CampusFind source on GitHub"><i class="fa-brands fa-github"></i></a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Connect Pro -->
+          <!-- Dirty D's Mobile RV Detailing -->
           <article class="card pcard reveal" style="--d:.08s">
-            <button class="pcard__media" data-case="case-connectpro" aria-label="Open Connect Pro case study">
-              <div class="frame"><div class="frame__bar"><i></i><i></i><i></i><span>connectpro.ct.ws/booking_service</span></div><div class="frame__view"><img src="assets/img/p2.webp" alt="Connect Pro service marketplace home page" loading="lazy" /></div></div>
+            <button class="pcard__media" data-case="case-dirtyds" aria-label="Open Dirty D's Mobile RV Detailing case study">
+              <div class="frame"><div class="frame__bar"><i></i><i></i><i></i><span>dirtydsmobilervdetailing.com</span></div><div class="frame__view"><img src="assets/img/p5.png" alt="Dirty D's Mobile RV Detailing project preview" loading="lazy" /></div></div>
             </button>
             <div class="pcard__body">
-              <div class="pcard__meta"><span class="chip chip--blue">Service marketplace</span></div>
-              <h3>Connect Pro</h3>
-              <p class="pcard__desc">A marketplace connecting clients with service providers, with dedicated dashboards and transparent booking tracking for each role.</p>
+              <div class="pcard__meta"><span class="chip chip--blue">Client website</span></div>
+              <h3>Dirty D's Mobile RV Detailing</h3>
+              <p class="pcard__desc">A client website for a mobile RV detailing business, presenting its services and service area with a clear path for customers to request an estimate or book a detail.</p>
               <ul class="points">
-                <li>Separate client and provider dashboards with isolated permissions.</li>
-                <li>Keyword and category filtering in PHP and MySQL.</li>
-                <li>Booking status tracking from request to completion.</li>
+                <li>Showcases exterior and interior detailing, wash packages, and additional RV care services.</li>
+                <li>Explains the business's service area and helps visitors estimate pricing based on their RV.</li>
+                <li>Uses responsive layouts, service imagery, and direct booking and contact actions.</li>
               </ul>
-              <ul class="tags"><li>PHP</li><li>PDO / MySQL</li><li>JavaScript</li><li>JSON</li><li>AJAX</li><li>Bootstrap</li></ul>
+              <ul class="tags"><li>HTML / CSS</li><li>JavaScript</li><li>Responsive design</li><li>Client website</li></ul>
               <div class="pcard__actions">
-                <button class="btn btn--primary btn--sm" data-case="case-connectpro">Case study <i class="fa-solid fa-arrow-right"></i></button>
-                <a class="icon-btn" style="width:40px;height:40px;border-radius:12px;font-size:.95rem" href="https://connectpro.ct.ws/booking_service/index.php" target="_blank" rel="noopener" aria-label="Connect Pro live demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                <a class="icon-btn" style="width:40px;height:40px;border-radius:12px;font-size:.95rem" href="https://github.com/Calebstack/ConnectPro" target="_blank" rel="noopener" aria-label="Connect Pro source on GitHub"><i class="fa-brands fa-github"></i></a>
+                <button class="btn btn--primary btn--sm" data-case="case-dirtyds">Case study <i class="fa-solid fa-arrow-right"></i></button>
+                <a class="icon-btn" style="width:40px;height:40px;border-radius:12px;font-size:.95rem" href="https://www.dirtydsmobilervdetailing.com/" target="_blank" rel="noopener" aria-label="Dirty D's Mobile RV Detailing live website"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
               </div>
             </div>
           </article>
+        </div>
 
-          <!-- SamPrime -->
-          <article class="card pcard reveal" style="--d:.16s">
-            <button class="pcard__media" data-case="case-samprime" aria-label="Open SamPrime case study">
-              <div class="frame"><div class="frame__bar"><i></i><i></i><i></i><span>samprime.site.je/samprime</span></div><div class="frame__view"><img src="assets/img/p3.webp" alt="SamPrime vehicle inventory page" loading="lazy" /></div></div>
-            </button>
-            <div class="pcard__body">
-              <div class="pcard__meta"><span class="chip chip--blue">Vehicle showcase</span></div>
-              <h3>SamPrime</h3>
-              <p class="pcard__desc">A vehicle showcase platform that lets SamPrime advertise its cars online and connect prospective buyers with available vehicles.</p>
-              <ul class="points">
-                <li>Car listings page plus individual vehicle detail pages.</li>
-                <li>PDO data layer with reusable classes and shared partials.</li>
-                <li>Admin area for managing vehicle listings.</li>
-              </ul>
-              <ul class="tags"><li>PHP</li><li>PDO / MySQL</li><li>JavaScript</li><li>HTML5</li><li>CSS3</li></ul>
-              <div class="pcard__actions">
-                <button class="btn btn--primary btn--sm" data-case="case-samprime">Case study <i class="fa-solid fa-arrow-right"></i></button>
-                <a class="icon-btn" style="width:40px;height:40px;border-radius:12px;font-size:.95rem" href="https://samprime.site.je/samprime/" target="_blank" rel="noopener" aria-label="SamPrime live demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                <a class="icon-btn" style="width:40px;height:40px;border-radius:12px;font-size:.95rem" href="https://github.com/Calebstack/samprime" target="_blank" rel="noopener" aria-label="SamPrime source on GitHub"><i class="fa-brands fa-github"></i></a>
+        <div class="more-projects reveal" id="moreProjects">
+          <h3 class="more-projects__title">More projects</h3>
+          <button type="button" class="btn btn--ghost btn--sm mobile-more-btn" id="moreProjectsBtn" aria-expanded="false" aria-controls="moreProjectsGrid">Show more projects (2) <i class="fa-solid fa-chevron-down"></i></button>
+          <div class="projects projects--compact mobile-collapsible" id="moreProjectsGrid">
+            <!-- CampusFind -->
+            <article class="card pcard pcard--compact">
+              <button class="pcard__media" data-case="case-campusfind" aria-label="Open CampusFind case study">
+                <div class="frame"><div class="frame__bar"><i></i><i></i><i></i><span>campusfind.xo.je/campus</span></div><div class="frame__view"><img src="assets/img/p1.webp" alt="CampusFind lost and found web app home page" loading="lazy" /></div></div>
+              </button>
+              <div class="pcard__body">
+                <div class="pcard__meta"><span class="chip chip--blue">Lost &amp; found</span></div>
+                <h3>CampusFind</h3>
+                <p class="pcard__desc">A responsive lost-and-found platform for 50+ students and administrators to report, search for and reclaim items on campus.</p>
+                <ul class="tags"><li>PHP</li><li>PDO / MySQL</li><li>AJAX</li><li>jQuery</li><li>Bootstrap</li></ul>
+                <div class="pcard__actions">
+                  <button class="btn btn--primary btn--sm" data-case="case-campusfind">Case study <i class="fa-solid fa-arrow-right"></i></button>
+                  <a class="icon-btn" style="width:40px;height:40px;border-radius:12px;font-size:.95rem" href="https://campusfind.xo.je/campus/" target="_blank" rel="noopener" aria-label="CampusFind live demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                  <a class="icon-btn" style="width:40px;height:40px;border-radius:12px;font-size:.95rem" href="https://github.com/Calebstack/CampusFind" target="_blank" rel="noopener" aria-label="CampusFind source on GitHub"><i class="fa-brands fa-github"></i></a>
+                </div>
               </div>
-            </div>
-          </article>
+            </article>
+
+            <!-- SamPrime -->
+            <article class="card pcard pcard--compact">
+              <button class="pcard__media" data-case="case-samprime" aria-label="Open SamPrime case study">
+                <div class="frame"><div class="frame__bar"><i></i><i></i><i></i><span>samprime.site.je/samprime</span></div><div class="frame__view"><img src="assets/img/p3.webp" alt="SamPrime vehicle inventory page" loading="lazy" /></div></div>
+              </button>
+              <div class="pcard__body">
+                <div class="pcard__meta"><span class="chip chip--blue">Vehicle showcase</span></div>
+                <h3>SamPrime</h3>
+                <p class="pcard__desc">A vehicle showcase platform that lets SamPrime advertise its cars online and connect prospective buyers with available vehicles.</p>
+                <ul class="tags"><li>PHP</li><li>PDO / MySQL</li><li>JavaScript</li><li>HTML5</li><li>CSS3</li></ul>
+                <div class="pcard__actions">
+                  <button class="btn btn--primary btn--sm" data-case="case-samprime">Case study <i class="fa-solid fa-arrow-right"></i></button>
+                  <a class="icon-btn" style="width:40px;height:40px;border-radius:12px;font-size:.95rem" href="https://samprime.site.je/samprime/" target="_blank" rel="noopener" aria-label="SamPrime live demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                  <a class="icon-btn" style="width:40px;height:40px;border-radius:12px;font-size:.95rem" href="https://github.com/Calebstack/samprime" target="_blank" rel="noopener" aria-label="SamPrime source on GitHub"><i class="fa-brands fa-github"></i></a>
+                </div>
+              </div>
+            </article>
+          </div>
         </div>
       </div>
     </section>
@@ -386,13 +270,13 @@
     <section id="skills" class="block" style="padding-top:0">
       <div class="container">
         <div class="sec-head reveal">
-          <div class="eyebrow">04 — Technical skills</div>
+          <div class="eyebrow">02 — Technical skills</div>
           <h2 class="sec-title">My <span class="grad">toolkit.</span></h2>
           <p class="sec-sub">What I work with day to day, grouped by where it sits in the stack.</p>
         </div>
 
         <div class="skills">
-          <div class="card reveal">
+          <div class="skill-row reveal">
             <h3><i class="fa-solid fa-server"></i> Backend &amp; PHP framework</h3>
             <ul class="chips">
               <li><i class="fa-brands fa-php" style="color:#8a8fd0"></i>PHP</li>
@@ -401,7 +285,7 @@
               <li><i class="fa-solid fa-user-shield" style="color:var(--accent)"></i>Auth &amp; Authorization</li>
             </ul>
           </div>
-          <div class="card reveal" style="--d:.06s">
+          <div class="skill-row reveal" style="--d:.04s">
             <h3><i class="fa-solid fa-database"></i> Databases</h3>
             <ul class="chips">
               <li><i class="fa-solid fa-database" style="color:#4aa3d8"></i>MySQL</li>
@@ -409,7 +293,7 @@
               <li><i class="fa-solid fa-shield-halved" style="color:var(--accent)"></i>PDO (prepared statements)</li>
             </ul>
           </div>
-          <div class="card reveal" style="--d:.12s">
+          <div class="skill-row reveal" style="--d:.08s">
             <h3><i class="fa-solid fa-code"></i> Frontend</h3>
             <ul class="chips">
               <li><i class="fa-brands fa-js" style="color:#f0c800"></i>JavaScript (ES6+)</li>
@@ -420,19 +304,20 @@
               <li><i class="fa-solid fa-arrows-rotate" style="color:var(--accent)"></i>AJAX</li>
             </ul>
           </div>
-          <div class="card reveal">
+          <div class="skill-row reveal" style="--d:.12s">
             <h3><i class="fa-solid fa-credit-card"></i> Integrations</h3>
             <ul class="chips">
               <li><i class="fa-solid fa-credit-card" style="color:var(--accent)"></i>Paystack API</li>
               <li><i class="fa-solid fa-envelope" style="color:var(--accent)"></i>SMTP (OTP &amp; password reset)</li>
             </ul>
           </div>
-          <div class="card reveal" style="--d:.06s">
+          <div class="skill-row reveal" style="--d:.16s">
             <h3><i class="fa-solid fa-cloud"></i> Cloud &amp; tools</h3>
             <ul class="chips">
-              <li><i class="fa-brands fa-aws" style="color:#ff9900"></i>AWS (EC2, S3, RDS)</li>
+              <li><i class="fa-brands fa-aws" style="color:#ff9900"></i>AWS (familiar)</li>
               <li><i class="fa-brands fa-docker" style="color:#2f9be8"></i>Docker</li>
               <li><i class="fa-brands fa-git-alt" style="color:#f1502f"></i>Git &amp; GitHub</li>
+              <li><i class="fa-solid fa-cloud" style="color:var(--accent)"></i>Render</li>
               <li><i class="fa-solid fa-cloud-arrow-up" style="color:var(--accent)"></i>Vercel</li>
               <li><i class="fa-solid fa-train" style="color:var(--accent)"></i>Railway</li>
               <li><i class="fa-solid fa-wand-magic-sparkles" style="color:var(--accent)"></i>Anti-Gravity</li>
@@ -440,7 +325,7 @@
               <li><i class="fa-solid fa-server" style="color:var(--accent)"></i>XAMPP</li>
             </ul>
           </div>
-          <div class="card reveal" style="--d:.12s">
+          <div class="skill-row reveal" style="--d:.2s">
             <h3><i class="fa-solid fa-pen-ruler"></i> Design</h3>
             <ul class="chips">
               <li><i class="fa-brands fa-figma" style="color:#f24e1e"></i>Figma</li>
@@ -458,6 +343,108 @@
             <li><i class="fa-solid fa-vial" style="color:var(--accent)"></i>Automated testing</li>
             <li><i class="fa-solid fa-code-branch" style="color:var(--accent)"></i>CI/CD basics</li>
           </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="block" style="padding-top:0">
+      <div class="container">
+        <div class="sec-head reveal">
+          <div class="eyebrow">03 — Professional experience</div>
+          <h2 class="sec-title">Professional experience <span class="grad">&amp; education.</span></h2>
+          <p class="sec-sub">Client projects, product and design roles, software development training, and academic experience.</p>
+        </div>
+
+        <div class="timeline" id="experienceTimeline">
+          <article class="tl reveal">
+            <div class="tl__date"><b>Aug – Present</b>2026</div>
+            <div class="tl__body">
+              <div class="tl__top"><span class="chip">Freelance</span></div>
+              <h3>Freelance Web Developer</h3>
+              <div class="tl__org"><a href="https://kabneticportfolio.vercel.app/" target="_blank" rel="noopener">View freelance portfolio <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+              <ul>
+                <li>Secured projects with multiple international clients, tailoring each website to their goals and requirements.</li>
+                <li>Delivered client websites meeting each client's expectations and integrated chatbot features to guide prospective customers to relevant services.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="tl reveal">
+            <div class="tl__date"><b>Apr – Jul</b>2026</div>
+            <div class="tl__body">
+              <div class="tl__top"><span class="chip">Training</span></div>
+              <h3>Software Development Bootcamp Trainee</h3>
+              <div class="tl__org">Moat Academy</div>
+              <ul>
+                <li>Completed an intensive full-stack curriculum covering HTML, CSS, JavaScript, PHP, MySQL, Bootstrap and Git, delivering 2 hands-on projects to sprint deadlines.</li>
+                <li>Earned a Software Development Certificate by completing every required project milestone and assessment.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="tl reveal tl--extra">
+            <div class="tl__date"><b>Feb – Jul</b>2026</div>
+            <div class="tl__body">
+              <div class="tl__top"><span class="chip chip--blue">Design</span></div>
+              <h3>UI Designer <span style="font-weight:400;color:var(--muted);font-size:.85em">(alongside the bootcamp)</span></h3>
+              <div class="tl__org">HOPn <span>— Germany (Remote)</span></div>
+              <ul>
+                <li>Mapped the applicant journey for a SaaS recruitment platform's HR-AI CV workflow — from upload through AI-assisted screening to shortlisting — into a fully navigable Figma prototype, working directly with data and logic requirements.</li>
+                <li>Built responsive screens and interaction states for a finance app's onboarding-to-conversion flow, coordinating with stakeholders on requirements.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="tl reveal tl--extra">
+            <div class="tl__date"><b>Jan – Dec</b>2025</div>
+            <div class="tl__body">
+              <div class="tl__top"><span class="chip chip--blue">Design</span><span class="chip">NYSC</span></div>
+              <h3>UI &amp; Graphics Designer</h3>
+              <div class="tl__org">Powersoft Integrated Solutions Ltd <span>— Ikeja, Lagos</span></div>
+              <ul>
+                <li>Designed and prototyped a multi-payment approval workflow end-to-end, from static screens through animated, interactive Figma prototypes, ahead of development handoff.</li>
+                <li>Delivered consistent, on-schedule output across multiple simultaneous design workstreams while communicating regularly with project managers and stakeholders.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="tl reveal tl--extra">
+            <div class="tl__date"><b>2020 – 2024</b>Feb – Oct</div>
+            <div class="tl__body">
+              <div class="tl__top"><span class="chip">Education</span></div>
+              <h3>B.Sc. Computer Science</h3>
+              <div class="tl__org">Redeemer's University</div>
+              <ul>
+                <li>Also holds the NYSC Certificate of National Service (2025) and the Moat Academy Software Development Certificate (2026).</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+        <button type="button" class="btn btn--ghost btn--sm mobile-more-btn" id="moreExperienceBtn" aria-expanded="false" aria-controls="experienceTimeline">Show earlier experience (3) <i class="fa-solid fa-chevron-down"></i></button>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="block" style="padding-top:0">
+      <div class="container">
+        <div class="about">
+          <div class="about__text reveal">
+            <div class="eyebrow">04 — About me</div>
+            <h2 class="sec-title" style="margin-bottom:1.6rem">A developer who cares how it works <span class="grad">and how it feels.</span></h2>
+            <p>I'm Caleb, a full-stack web developer with a <strong>B.Sc. in Computer Science from Redeemer's University</strong> and full-stack training from <strong>Moat Academy</strong>.</p>
+            <p>I work across the stack with PHP, Laravel, MySQL, and JavaScript — turning ideas into database-backed applications with clean, responsive interfaces, informed by my background in UI/UX and graphics design.</p>
+            <div class="callout">
+              <span class="pulse"></span>
+              <div><b>Looking for my first full-time role</b><span>I want a team where I can keep learning, contribute real value early, and grow alongside experienced engineers.</span></div>
+            </div>
+          </div>
+
+          <div class="bring">
+            <div class="card reveal" style="--d:.05s"><div class="ico"><i class="fa-solid fa-database"></i></div><div><h3>Database-first thinking</h3><p>Relational schemas and PDO prepared statements keep data organised and injection risk low.</p></div></div>
+            <div class="card reveal" style="--d:.12s"><div class="ico"><i class="fa-solid fa-user-shield"></i></div><div><h3>Security basics</h3><p>Session-based role access, password hashing and OTP-verified accounts in the apps I build.</p></div></div>
+            <div class="card reveal" style="--d:.19s"><div class="ico"><i class="fa-solid fa-pen-ruler"></i></div><div><h3>Design-aware engineer</h3><p>Figma prototypes and requirements work mean I read designs well and ship interfaces that match.</p></div></div>
+          </div>
         </div>
       </div>
     </section>
@@ -482,9 +469,9 @@
             <h5>Professional summary</h5>
             <p>Full-Stack / Backend Web Developer with a B.Sc. in Computer Science, building secure, database-driven web applications in PHP and Laravel backed by MySQL.</p>
             <h5>Key projects</h5>
-            <div class="row"><span><b>Employra</b> — Job search · CV feedback</span></div>
-            <div class="row"><span><b>Dirty D's</b> — Client website · Responsive UI</span></div>
-            <div class="row"><span><b>Campus Find</b> — PHP · PDO / MySQL · AJAX</span></div>
+            <div class="row"><span><b>Caleb's Corner</b> — Laravel · Gmail API · AI workspace</span></div>
+            <div class="row"><span><b>Employra</b> — Hiring platform (in development)</span></div>
+            <div class="row"><span><b>Fazobeth Ventures</b> — PHP · MySQL · Paystack</span></div>
             <h5>Experience</h5>
             <div class="row"><span><b>Freelance Web Developer</b>, international clients</span><em>2026–</em></div>
             <div class="row"><span><b>Software Development Bootcamp Trainee</b>, Moat Academy</span><em>2026</em></div>
@@ -552,7 +539,7 @@
   </dialog>
 
   <dialog class="case" id="case-employra" aria-labelledby="t-employra">
-    <div class="case__head"><div><span class="chip">Hiring platform</span><h3 id="t-employra" style="display:inline">Employra</h3></div><button class="icon-btn" data-close aria-label="Close case study"><i class="fa-solid fa-xmark"></i></button></div>
+    <div class="case__head"><div><span class="chip chip--blue">Hiring platform</span><span class="chip">In development</span><h3 id="t-employra" style="display:inline">Employra</h3></div><button class="icon-btn" data-close aria-label="Close case study"><i class="fa-solid fa-xmark"></i></button></div>
     <div class="case__body">
       <div class="case__shot"><img src="assets/img/p6.png" alt="Employra job platform home page" loading="lazy" /></div>
       <div>
@@ -628,27 +615,27 @@
     </div>
   </dialog>
 
-  <dialog class="case" id="case-connectpro" aria-labelledby="t-connectpro">
-    <div class="case__head"><div><span class="chip">Service marketplace</span><h3 id="t-connectpro" style="display:inline">Connect Pro</h3></div><button class="icon-btn" data-close aria-label="Close case study"><i class="fa-solid fa-xmark"></i></button></div>
+  <dialog class="case" id="case-calebscorner" aria-labelledby="t-calebscorner">
+    <div class="case__head"><div><span class="chip chip--blue">Personal AI workspace</span><h3 id="t-calebscorner" style="display:inline">Caleb's Corner</h3></div><button class="icon-btn" data-close aria-label="Close case study"><i class="fa-solid fa-xmark"></i></button></div>
     <div class="case__body">
-      <div class="case__shot"><img src="assets/img/p2.webp" alt="Connect Pro home page" loading="lazy" /></div>
+      <div class="case__shot"><img src="assets/img/p7.webp" alt="Caleb's Corner home page" loading="lazy" /></div>
       <div>
         <h4>Overview</h4>
-        <p>A service marketplace connecting clients with service providers, with dedicated dashboards and transparent booking tracking for each role — so everyone can see where a request stands from the first click to completion.</p>
+        <p>A Laravel personal website paired with a private, single-user AI workspace for managing leads, job search, Gmail outreach and follow-ups.</p>
         <h4 style="margin-top:1.6rem">Stack</h4>
-        <ul class="tags"><li>PHP</li><li>PDO / MySQL</li><li>JavaScript</li><li>JSON</li><li>AJAX</li><li>Bootstrap</li></ul>
+        <ul class="tags"><li>Laravel</li><li>PHP</li><li>Bootstrap</li><li>Gmail API</li><li>AI APIs</li><li>OpenStreetMap</li><li>Docker</li></ul>
       </div>
       <div>
         <h4>What I built</h4>
         <ul class="points">
-          <li>Separate PHP-driven client and provider dashboards, keeping each role's interface and permissions cleanly isolated.</li>
-          <li>Keyword and category filtering with PHP and MySQL to speed up service discovery for clients.</li>
-          <li>A booking management system with PDO-backed status tracking, giving users real-time visibility from request through completion.</li>
+          <li>Public personality-driven site plus an owner-only workspace with single-user auth and Gmail OAuth.</li>
+          <li>AI-assisted email drafting, voice transcription, OpenStreetMap lead discovery and PDF exports.</li>
+          <li>Docker on Render with a cron endpoint for reply and follow-up checks.</li>
         </ul>
       </div>
       <div class="case__links">
-        <a class="btn btn--primary" href="https://connectpro.ct.ws/booking_service/index.php" target="_blank" rel="noopener">Live demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-        <a class="btn btn--ghost" href="https://github.com/Calebstack/ConnectPro" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Source code</a>
+        <a class="btn btn--primary" href="https://calebs-corner.onrender.com/" target="_blank" rel="noopener">Live demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        <a class="btn btn--ghost" href="https://github.com/Calebstack/calebs-corner" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Source code</a>
       </div>
     </div>
   </dialog>
@@ -687,7 +674,7 @@
           <p>Building thoughtful digital experiences, from idea to launch.</p>
         </div>
         <nav aria-label="Footer">
-          <a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#resume">Résumé</a><a href="#contact">Contact</a>
+          <a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#about">About</a><a href="#resume">Résumé</a><a href="#contact">Contact</a>
         </nav>
         <div class="foot__socials" aria-label="Social links">
           <a class="icon-btn" href="https://github.com/Calebstack" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>

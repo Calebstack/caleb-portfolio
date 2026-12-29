@@ -94,5 +94,18 @@
     }
   });
 
+  /* ---- Mobile show-more toggles ---- */
+  function setupMobileMore(btnId, targetId, showLabel, hideLabel) {
+    const btn = $(btnId), target = $(targetId);
+    if (!btn || !target) return;
+    btn.addEventListener('click', () => {
+      const open = target.classList.toggle('is-open');
+      btn.setAttribute('aria-expanded', String(open));
+      btn.innerHTML = (open ? hideLabel : showLabel) + ' <i class="fa-solid ' + (open ? 'fa-chevron-up' : 'fa-chevron-down') + '"></i>';
+    });
+  }
+  setupMobileMore('#moreProjectsBtn', '#moreProjectsGrid', 'Show more projects (2)', 'Show fewer projects');
+  setupMobileMore('#moreExperienceBtn', '#experienceTimeline', 'Show earlier experience (3)', 'Show less experience');
+
   $('#yr').textContent = new Date().getFullYear();
 })();
